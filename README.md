@@ -43,7 +43,7 @@ Extensive experiments on OPV2V-H and V2XSet demonstrate improved detection perfo
 ### Stage-1 and Stage-2: Homogeneous Base and Modality-Specific Teachers
 
 <p align="center">
-  <img width="1000" alt="UniSMART Stage-1 and Stage-2" src="Figures/figure1.png" />
+  <img width="1000" alt="UniSMART Stage-1 and Stage-2" src="figures/Figure1.png" />
 </p>
 
 <p align="center">
@@ -53,7 +53,7 @@ Extensive experiments on OPV2V-H and V2XSet demonstrate improved detection perfo
 ### Stage-3: Universal Student Distillation
 
 <p align="center">
-  <img width="1000" alt="UniSMART Stage-3 Universal Student" src="Figures/figure2.png" />
+  <img width="1000" alt="UniSMART Stage-3 Universal Student" src="figures/Figure2.png" />
 </p>
 
 <p align="center">
